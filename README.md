@@ -31,7 +31,7 @@ A **professional-grade machine learning project** implementing a complete data s
 | Resource | Link |
 |----------|------|
 | 📊 **Kaggle Notebook** | [Titanic Competition](https://www.kaggle.com/code/shreyashpatil217/titanic-survival-prediction-advanced-machine) |
-| 📁 **GitHub Repository** | [ShreyashPatil530](https://github.com/ShreyashPatil530) |
+| 📁 **GitHub Repository** | [ShreyashPatil530](https://github.com/ShreyashPatil530/-Titanic-Survival-Prediction---Advanced-ML-Project) |
 | 🌐 **Portfolio** | [Portfolio](https://shreyash-patil-portfolio1.netlify.app/) |
 | 📧 **Email** | [shreyashpatil530@gmail.com](mailto:shreyashpatil530@gmail.com) |
 
